@@ -68,7 +68,7 @@ LLM
   v
 Answer + Source
 
-**## AWS Services**
+## AWS Services
 
 The project will progressively use AWS services including:
 - Amazon Bedrock
